@@ -1,0 +1,50 @@
+=== ATE trans_part
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	0.127394
+      mean	0.051351
+    median	0.048162
+       min	0.006332
+      rmse	0.055401
+       sse	8.541754
+       std	0.020792
+
+=== RPE trans_part 8 m
+RPE w.r.t. translation part (m)
+for delta = 8.0 (m) using all pairs
+(with SE(3) Umeyama alignment)
+
+       max	0.132346
+      mean	0.057860
+    median	0.057314
+       min	0.004318
+      rmse	0.064653
+       sse	9.965183
+       std	0.028849
+
+=== ATE angle_deg
+APE w.r.t. rotation angle in degrees (deg)
+(with SE(3) Umeyama alignment)
+
+       max	1.650089
+      mean	0.591380
+    median	0.572128
+       min	0.102210
+      rmse	0.638567
+       sse	1134.816638
+       std	0.240909
+
+=== RPE angle_deg 8 m
+RPE w.r.t. rotation angle in degrees (deg)
+for delta = 8.0 (m) using all pairs
+(with SE(3) Umeyama alignment)
+
+       max	1.309559
+      mean	0.629441
+    median	0.605164
+       min	0.090109
+      rmse	0.687569
+       sse	1127.037954
+       std	0.276686
+
